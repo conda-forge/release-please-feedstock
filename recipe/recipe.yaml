@@ -1,5 +1,5 @@
 context:
-  version: "17.13.0"
+  version: "17.13.1"
 
 package:
   name: release-please
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/release-please/-/release-please-${{ version }}.tgz
-  sha256: e3572d2ba170e349bd2a29b16435d3ec415f4d1f9d88e08ad00d517025a37476
+  sha256: a382b7dd8038c0f20aedddac6a51312523ecc3bea03453af73981e48419ee230
 
 build:
   number: 0
